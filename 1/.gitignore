@@ -1,0 +1,105 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+venv/
+env/
+ENV/
+.venv
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Kaggle API
+.kaggle/
+kaggle.json
+
+# Data folder (exclude)
+data/
+
+# Databases (include the folder but can exclude specific db files if needed)
+# databases/  # Commented out to include databases folder
+# *.db       # Commented out to include .db files
+# *.sqlite   # Commented out to include .sqlite files
+# *.sqlite3  # Commented out to include .sqlite3 files
+
+# Data files
+*.csv
+*.xlsx
+*.xls
+*.json.gz
+*.parquet
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+*.ipynb
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Logs
+*.log
+logs/
+*.log.*
+
+# Test coverage
+htmlcov/
+.coverage
+.coverage.*
+.cache
+.pytest_cache/
+nosetests.xml
+coverage.xml
+*.cover
+
+# Documentation
+docs/_build/
+site/
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+*.bak
+*.backup
+
+# Model files (if any)
+models/
+*.pkl
+*.joblib
+*.h5
+*.pt
+*.pth
+
+# Archive files
+*.zip
+*.tar
+*.tar.gz
+*.rar
+*.7z
